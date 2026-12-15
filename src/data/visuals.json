@@ -1,5 +1,29 @@
 [
   {
+    "id": "devfest-lyon-2026",
+    "type": "image",
+    "title": "DevFest Lyon 2026 - Drawing the world",
+    "occasion": "Design pour la conférence DevFest Lyon 2026.",
+    "year": 2026,
+    "image": "/img/visuals/Devfest_Lyon_2026.png"
+  },
+  {
+    "id": "devfest-lyon-2026-canard-haut-de-forme",
+    "type": "image",
+    "title": "DevFest Lyon 2026 - Zenikanard Haut-de-forme",
+    "occasion": "Design pour la conférence DevFest Lyon 2026.",
+    "year": 2026,
+    "image": "/img/visuals/Devfest_Lyon_2026_Canard_Haut_de_forme.jpg"
+  },
+  {
+    "id": "devfest-lyon-2026-canard-beret",
+    "type": "image",
+    "title": "DevFest Lyon 2026 - Zenikanard Béret",
+    "occasion": "Design pour la conférence DevFest Lyon 2026.",
+    "year": 2026,
+    "image": "/img/visuals/Devfest_Lyon_2026_Canard_Beret.jpg"
+  },
+  {
     "id": "devfest-2025",
     "type": "image",
     "title": "DevFest Nantes 2025",
